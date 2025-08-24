@@ -1,0 +1,97 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  background-image: url("faviboy.jpg");
+  background-position: center;
+  background-size: cover;
+  font-family: "Poppins", sans-serif;
+}
+
+.header {
+  background-color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 60px;
+  padding-right: 10px;
+  color: black;
+  font-size: small;
+  border-bottom: 2px solid black;
+}
+
+h2 {
+  padding: 15px;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+ul {
+  list-style: none;
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+li {
+  padding: 10px;
+  cursor: pointer;
+  font-size: 11px;
+  font-style: italic;
+}
+
+a {
+  text-decoration: none;
+  color: orangered;
+}
+
+a:hover {
+  color: black;
+  transition: 0.3s;
+}
+
+.sidebar {
+  position: fixed;
+  right: 0;
+  top: 0;
+  width: 200px;
+  height: 100vh;
+  z-index: 999;
+  display: none;
+  flex-direction: column;
+  background-color: rgb(232, 226, 226);
+  box-shadow: -2px 0 5px rgba(0, 0, 0, 0.1);
+  padding: 10px;
+  align-items: flex-start;
+  justify-content: flex-start;
+}
+
+.menu-icon {
+  display: none;
+
+  cursor: pointer;
+}
+
+.close-icon {
+  cursor: pointer;
+}
+
+@media (max-width: 768px) {
+  .menu-icon {
+    display: block;
+  }
+
+  .display {
+    display: none;
+  }
+}
+
+@media (max-width: 320px) {
+  .sidebar {
+    width: 100%;
+  }
+}
